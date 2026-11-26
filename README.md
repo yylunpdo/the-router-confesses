@@ -10,7 +10,7 @@ A make.fun bounty entry: one line in which a home Wi-Fi router excuses itself fo
 
 `main.py` (pure Python standard library, deterministic) writes a single line — at most 200 characters — to `/output/entry.txt`:
 
-> Sorry - I fainted the second the killer's face appeared: my lights blinked twice, my password changed itself, and honestly, I couldn't handle the truth.
+> Sorry - I saw the killer's face, panicked, and fainted: my lights blinked twice, I changed my own password, and honestly, I couldn't handle the truth.
 
 ## Run
 
